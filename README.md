@@ -62,3 +62,4 @@ Adopt the habit of pinning an explicit model version in every call from day one.
 Replicate Cli is a command line client for the Replicate platform. Replicate and model names referenced here are trademarks of their respective owners. Behavior may differ across client versions and Windows builds.
 
 <!-- m:1011bf1f37 -->
+
